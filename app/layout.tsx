@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Montserrat, Inter } from "next/font/google";
 import PromoBar from "./promo-bar";
+import CookieConsent from "./cookie-consent";
+import GoogleAnalytics from "./google-analytics";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -76,6 +78,8 @@ export default function RootLayout({
         />
         <PromoBar />
         {children}
+        <CookieConsent />
+        <GoogleAnalytics />
       </body>
     </html>
   );

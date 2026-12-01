@@ -163,6 +163,7 @@ export default function Privacidade() {
             <li><strong>Cookies de publicidade:</strong> Utilizados para entregar anúncios mais relevantes com base em seus interesses.</li>
           </ul>
           <p>Você pode gerenciar suas preferências de cookies através das configurações do seu navegador. No entanto, observe que desabilitar certos cookies pode afetar a funcionalidade do nosso site.</p>
+          <p>Utilizamos o <strong>Google Analytics</strong> para medir a audiência do nosso site, como páginas visitadas e tempo de permanência, de forma agregada e anonimizada (com anonimização de IP ativada). Esses cookies só são carregados após seu consentimento, dado através do aviso de cookies exibido na primeira visita ao site. Você pode retirar seu consentimento a qualquer momento limpando os dados de navegação do seu navegador para este site, o que fará o aviso de cookies ser exibido novamente. Saiba mais sobre como o Google trata esses dados na <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</p>
 
           <h3>10. Privacidade de crianças</h3>
           <p>Nossos serviços não são direcionados a indivíduos menores de 18 anos, e não coletamos intencionalmente informações pessoais de crianças. Se tomarmos conhecimento de que coletamos informações pessoais de uma criança sem o consentimento dos pais, tomaremos medidas para excluir essas informações o mais rápido possível.</p>
